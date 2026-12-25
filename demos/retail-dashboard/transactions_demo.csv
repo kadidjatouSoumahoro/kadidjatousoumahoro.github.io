@@ -1,0 +1,571 @@
+﻿id_vente;date;canal;produit;categorie;quantite;chiffre_affaires_ht_eur;cout_achat_eur;marge_brute_eur
+V0020;2026-06-01;"En ligne";"Bougie parfumée";"Maison";2;52,00;22,40;29,60
+V0046;2026-06-01;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0011;2026-06-02;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0013;2026-06-02;"En ligne";"Carte illustrée";"Papeterie";1;4,50;2,05;2,45
+V0026;2026-06-02;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0054;2026-06-02;"Boutique";"Savon artisanal";"Bien-être";1;8,10;3,50;4,60
+V0058;2026-06-02;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0006;2026-06-03;"Boutique";"Coffret bien-être";"Bien-être";1;40,50;25,90;14,60
+V0043;2026-06-04;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0007;2026-06-05;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0008;2026-06-05;"En ligne";"Savon artisanal";"Bien-être";1;8,10;3,50;4,60
+V0023;2026-06-05;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0038;2026-06-05;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0035;2026-06-06;"En ligne";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0060;2026-06-06;"Boutique";"Bijou fantaisie";"Accessoires";1;30,60;15,90;14,70
+V0032;2026-06-07;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0015;2026-06-08;"Boutique";"Affiche illustrée";"Papeterie";1;21,60;9,40;12,20
+V0022;2026-06-08;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0067;2026-06-08;"En ligne";"Tasse céramique";"Maison";2;38,00;16,20;21,80
+V0049;2026-06-09;"En ligne";"Pochette";"Accessoires";1;19,80;8,80;11,00
+V0050;2026-06-09;"En ligne";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0004;2026-06-10;"En ligne";"Coffret bien-être";"Bien-être";3;135,00;77,70;57,30
+V0031;2026-06-10;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0045;2026-06-10;"En ligne";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0053;2026-06-10;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0072;2026-06-10;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0009;2026-06-11;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0028;2026-06-11;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0001;2026-06-12;"Boutique";"Savon artisanal";"Bien-être";1;8,10;3,50;4,60
+V0025;2026-06-12;"En ligne";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0047;2026-06-12;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0003;2026-06-13;"En ligne";"Savon artisanal";"Bien-être";1;8,10;3,50;4,60
+V0005;2026-06-13;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0016;2026-06-13;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0039;2026-06-13;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0071;2026-06-13;"En ligne";"Affiche illustrée";"Papeterie";1;21,60;9,40;12,20
+V0024;2026-06-14;"Boutique";"Pochette";"Accessoires";1;19,80;8,80;11,00
+V0048;2026-06-14;"En ligne";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0057;2026-06-14;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0014;2026-06-15;"Boutique";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0021;2026-06-15;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0036;2026-06-16;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0055;2026-06-17;"Boutique";"Vase grès";"Maison";3;117,00;62,10;54,90
+V0040;2026-06-19;"Boutique";"Pochette";"Accessoires";1;19,80;8,80;11,00
+V0044;2026-06-19;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0012;2026-06-20;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0033;2026-06-20;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0027;2026-06-21;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0062;2026-06-21;"Boutique";"Coffret bien-être";"Bien-être";2;81,00;51,80;29,20
+V0064;2026-06-21;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0065;2026-06-21;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0030;2026-06-22;"En ligne";"Sac coton";"Accessoires";2;58,00;24,80;33,20
+V0056;2026-06-22;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0069;2026-06-22;"En ligne";"Vase grès";"Maison";2;70,20;41,40;28,80
+V0018;2026-06-23;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0034;2026-06-23;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0051;2026-06-23;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0061;2026-06-23;"Boutique";"Sac coton";"Accessoires";2;58,00;24,80;33,20
+V0066;2026-06-23;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0037;2026-06-24;"En ligne";"Carnet relié";"Papeterie";1;14,40;6,50;7,90
+V0042;2026-06-25;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0068;2026-06-25;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0010;2026-06-26;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0019;2026-06-26;"En ligne";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0041;2026-06-26;"Boutique";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0052;2026-06-26;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0029;2026-06-27;"Boutique";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0063;2026-06-27;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0002;2026-06-28;"En ligne";"Savon artisanal";"Bien-être";2;16,20;7,00;9,20
+V0017;2026-06-28;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0059;2026-06-28;"Boutique";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0070;2026-06-28;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0073;2026-06-28;"Boutique";"Coffret bien-être";"Bien-être";2;81,00;51,80;29,20
+V0082;2026-07-01;"Boutique";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0103;2026-07-01;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0106;2026-07-01;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0129;2026-07-01;"Boutique";"Bougie parfumée";"Maison";2;46,80;22,40;24,40
+V0141;2026-07-01;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0099;2026-07-02;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0090;2026-07-03;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0093;2026-07-03;"En ligne";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0150;2026-07-03;"Boutique";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0075;2026-07-04;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0131;2026-07-04;"Boutique";"Vase grès";"Maison";2;70,20;41,40;28,80
+V0083;2026-07-05;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0088;2026-07-05;"En ligne";"Carte illustrée";"Papeterie";2;9,00;4,10;4,90
+V0097;2026-07-05;"Boutique";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0121;2026-07-05;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0145;2026-07-05;"En ligne";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0081;2026-07-06;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0142;2026-07-06;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0143;2026-07-06;"En ligne";"Coffret bien-être";"Bien-être";1;40,50;25,90;14,60
+V0084;2026-07-07;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0110;2026-07-07;"En ligne";"Affiche illustrée";"Papeterie";1;21,60;9,40;12,20
+V0119;2026-07-07;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0127;2026-07-07;"Boutique";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0136;2026-07-07;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0116;2026-07-08;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0118;2026-07-08;"Boutique";"Pochette";"Accessoires";3;66,00;26,40;39,60
+V0120;2026-07-08;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0123;2026-07-08;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0135;2026-07-08;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0094;2026-07-09;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0105;2026-07-09;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0091;2026-07-10;"Boutique";"Sac coton";"Accessoires";2;58,00;24,80;33,20
+V0096;2026-07-12;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0124;2026-07-12;"Boutique";"Bougie parfumée";"Maison";2;52,00;22,40;29,60
+V0133;2026-07-12;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0089;2026-07-13;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0107;2026-07-13;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0113;2026-07-13;"Boutique";"Bougie parfumée";"Maison";2;46,80;22,40;24,40
+V0128;2026-07-13;"Boutique";"Bijou fantaisie";"Accessoires";2;61,20;31,80;29,40
+V0130;2026-07-13;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0074;2026-07-14;"En ligne";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0076;2026-07-14;"En ligne";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0115;2026-07-14;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0147;2026-07-14;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0086;2026-07-15;"Boutique";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0100;2026-07-15;"En ligne";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0122;2026-07-15;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0085;2026-07-16;"Boutique";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0087;2026-07-17;"Boutique";"Sac coton";"Accessoires";1;26,10;12,40;13,70
+V0144;2026-07-17;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0148;2026-07-17;"En ligne";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0104;2026-07-18;"En ligne";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0155;2026-07-18;"Boutique";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0126;2026-07-19;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0151;2026-07-19;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0077;2026-07-20;"Boutique";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0098;2026-07-21;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0125;2026-07-21;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0139;2026-07-21;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0149;2026-07-21;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0153;2026-07-21;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0140;2026-07-22;"Boutique";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0146;2026-07-22;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0108;2026-07-24;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0111;2026-07-24;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0114;2026-07-24;"En ligne";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0132;2026-07-24;"Boutique";"Savon artisanal";"Bien-être";1;8,10;3,50;4,60
+V0156;2026-07-24;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0112;2026-07-25;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0154;2026-07-25;"En ligne";"Coffret bien-être";"Bien-être";2;90,00;51,80;38,20
+V0078;2026-07-26;"En ligne";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0092;2026-07-26;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0095;2026-07-26;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0109;2026-07-26;"Boutique";"Tasse céramique";"Maison";2;34,20;16,20;18,00
+V0134;2026-07-26;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0137;2026-07-26;"Boutique";"Bougie parfumée";"Maison";2;52,00;22,40;29,60
+V0157;2026-07-26;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0079;2026-07-27;"En ligne";"Tasse céramique";"Maison";1;17,10;8,10;9,00
+V0080;2026-07-27;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0101;2026-07-27;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0138;2026-07-27;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0152;2026-07-27;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0102;2026-07-28;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0117;2026-07-28;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0169;2026-08-02;"En ligne";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0180;2026-08-02;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0203;2026-08-02;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0182;2026-08-03;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0158;2026-08-04;"Boutique";"Carnet relié";"Papeterie";1;14,40;6,50;7,90
+V0178;2026-08-04;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0179;2026-08-04;"En ligne";"Bijou fantaisie";"Accessoires";1;30,60;15,90;14,70
+V0186;2026-08-04;"En ligne";"Crème mains";"Bien-être";1;16,20;10,20;6,00
+V0162;2026-08-05;"Boutique";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0181;2026-08-05;"Boutique";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0197;2026-08-05;"En ligne";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0202;2026-08-05;"Boutique";"Carnet relié";"Papeterie";1;14,40;6,50;7,90
+V0220;2026-08-05;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0160;2026-08-06;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0168;2026-08-06;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0159;2026-08-08;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0163;2026-08-08;"Boutique";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0184;2026-08-08;"En ligne";"Affiche illustrée";"Papeterie";1;21,60;9,40;12,20
+V0194;2026-08-08;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0201;2026-08-08;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0165;2026-08-09;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0218;2026-08-09;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0173;2026-08-10;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0215;2026-08-10;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0174;2026-08-11;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0187;2026-08-11;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0192;2026-08-11;"En ligne";"Tasse céramique";"Maison";1;17,10;8,10;9,00
+V0205;2026-08-11;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0217;2026-08-11;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0190;2026-08-12;"En ligne";"Tasse céramique";"Maison";1;17,10;8,10;9,00
+V0207;2026-08-12;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0210;2026-08-12;"En ligne";"Sac coton";"Accessoires";3;87,00;37,20;49,80
+V0222;2026-08-12;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0161;2026-08-13;"Boutique";"Affiche illustrée";"Papeterie";1;21,60;9,40;12,20
+V0175;2026-08-14;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0183;2026-08-14;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0198;2026-08-14;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0206;2026-08-14;"En ligne";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0209;2026-08-14;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0172;2026-08-15;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0191;2026-08-15;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0199;2026-08-15;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0167;2026-08-16;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0176;2026-08-16;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0188;2026-08-16;"En ligne";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0185;2026-08-17;"Boutique";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0204;2026-08-17;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0211;2026-08-17;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0214;2026-08-17;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0216;2026-08-17;"En ligne";"Vase grès";"Maison";1;35,10;20,70;14,40
+V0164;2026-08-18;"En ligne";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0208;2026-08-18;"Boutique";"Carnet relié";"Papeterie";3;48,00;19,50;28,50
+V0166;2026-08-19;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0177;2026-08-19;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0195;2026-08-19;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0212;2026-08-19;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0221;2026-08-19;"En ligne";"Sac coton";"Accessoires";2;58,00;24,80;33,20
+V0200;2026-08-21;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0196;2026-08-22;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0219;2026-08-23;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0223;2026-08-24;"Boutique";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0171;2026-08-25;"En ligne";"Bijou fantaisie";"Accessoires";3;91,80;47,70;44,10
+V0193;2026-08-25;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0213;2026-08-25;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0170;2026-08-28;"En ligne";"Tasse céramique";"Maison";1;17,10;8,10;9,00
+V0189;2026-08-28;"En ligne";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0298;2026-09-01;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0307;2026-09-01;"En ligne";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0308;2026-09-01;"Boutique";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0225;2026-09-02;"Boutique";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0231;2026-09-02;"Boutique";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0269;2026-09-02;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0301;2026-09-02;"Boutique";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0266;2026-09-03;"Boutique";"Savon artisanal";"Bien-être";1;8,10;3,50;4,60
+V0271;2026-09-03;"Boutique";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0290;2026-09-03;"Boutique";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0294;2026-09-03;"En ligne";"Bougie parfumée";"Maison";2;46,80;22,40;24,40
+V0302;2026-09-03;"En ligne";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0260;2026-09-04;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0283;2026-09-04;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0287;2026-09-04;"En ligne";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0297;2026-09-04;"En ligne";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0318;2026-09-05;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0246;2026-09-06;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0265;2026-09-06;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0275;2026-09-06;"Boutique";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0310;2026-09-06;"En ligne";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0313;2026-09-06;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0232;2026-09-07;"En ligne";"Carnet relié";"Papeterie";1;14,40;6,50;7,90
+V0254;2026-09-07;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0263;2026-09-07;"Boutique";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0282;2026-09-07;"Boutique";"Affiche illustrée";"Papeterie";1;21,60;9,40;12,20
+V0247;2026-09-08;"En ligne";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0255;2026-09-08;"En ligne";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0286;2026-09-08;"Boutique";"Savon artisanal";"Bien-être";1;8,10;3,50;4,60
+V0233;2026-09-09;"En ligne";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0267;2026-09-09;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0243;2026-09-11;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0262;2026-09-11;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0272;2026-09-11;"Boutique";"Vase grès";"Maison";1;35,10;20,70;14,40
+V0274;2026-09-11;"En ligne";"Bougie parfumée";"Maison";1;23,40;11,20;12,20
+V0281;2026-09-12;"En ligne";"Bijou fantaisie";"Accessoires";1;30,60;15,90;14,70
+V0306;2026-09-12;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0228;2026-09-13;"Boutique";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0251;2026-09-13;"Boutique";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0295;2026-09-13;"En ligne";"Affiche illustrée";"Papeterie";1;21,60;9,40;12,20
+V0314;2026-09-13;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0226;2026-09-14;"En ligne";"Bougie parfumée";"Maison";1;23,40;11,20;12,20
+V0242;2026-09-14;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0248;2026-09-14;"En ligne";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0296;2026-09-14;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0303;2026-09-14;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0309;2026-09-14;"En ligne";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0241;2026-09-15;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0264;2026-09-15;"En ligne";"Vase grès";"Maison";2;70,20;41,40;28,80
+V0292;2026-09-15;"En ligne";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0279;2026-09-16;"En ligne";"Crème mains";"Bien-être";2;32,40;20,40;12,00
+V0300;2026-09-16;"Boutique";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0227;2026-09-17;"En ligne";"Bougie parfumée";"Maison";1;23,40;11,20;12,20
+V0252;2026-09-17;"En ligne";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0305;2026-09-17;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0235;2026-09-18;"Boutique";"Sac coton";"Accessoires";2;58,00;24,80;33,20
+V0238;2026-09-18;"Boutique";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0288;2026-09-18;"Boutique";"Sac coton";"Accessoires";2;52,20;24,80;27,40
+V0311;2026-09-18;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0316;2026-09-18;"En ligne";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0259;2026-09-19;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0289;2026-09-19;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0229;2026-09-20;"Boutique";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0234;2026-09-20;"Boutique";"Vase grès";"Maison";3;117,00;62,10;54,90
+V0258;2026-09-20;"En ligne";"Sac coton";"Accessoires";1;26,10;12,40;13,70
+V0278;2026-09-20;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0236;2026-09-21;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0245;2026-09-21;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0291;2026-09-21;"Boutique";"Bijou fantaisie";"Accessoires";1;30,60;15,90;14,70
+V0312;2026-09-21;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0317;2026-09-21;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0244;2026-09-22;"Boutique";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0273;2026-09-22;"Boutique";"Pochette";"Accessoires";2;39,60;17,60;22,00
+V0285;2026-09-22;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0315;2026-09-22;"En ligne";"Pochette";"Accessoires";1;19,80;8,80;11,00
+V0230;2026-09-23;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0240;2026-09-23;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0250;2026-09-23;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0256;2026-09-23;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0277;2026-09-23;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0224;2026-09-24;"En ligne";"Sac coton";"Accessoires";2;58,00;24,80;33,20
+V0280;2026-09-24;"Boutique";"Pochette";"Accessoires";2;39,60;17,60;22,00
+V0253;2026-09-25;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0261;2026-09-25;"Boutique";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0304;2026-09-25;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0237;2026-09-26;"Boutique";"Carte illustrée";"Papeterie";1;4,50;2,05;2,45
+V0239;2026-09-26;"Boutique";"Pochette";"Accessoires";2;39,60;17,60;22,00
+V0249;2026-09-26;"Boutique";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0257;2026-09-27;"Boutique";"Sac coton";"Accessoires";1;26,10;12,40;13,70
+V0276;2026-09-27;"En ligne";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0284;2026-09-27;"En ligne";"Coffret bien-être";"Bien-être";2;90,00;51,80;38,20
+V0293;2026-09-27;"En ligne";"Coffret bien-être";"Bien-être";2;90,00;51,80;38,20
+V0299;2026-09-27;"En ligne";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0268;2026-09-28;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0270;2026-09-28;"Boutique";"Bougie parfumée";"Maison";1;23,40;11,20;12,20
+V0339;2026-10-01;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0365;2026-10-01;"En ligne";"Bougie parfumée";"Maison";1;23,40;11,20;12,20
+V0398;2026-10-01;"En ligne";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0427;2026-10-01;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0338;2026-10-02;"En ligne";"Coffret bien-être";"Bien-être";2;90,00;51,80;38,20
+V0342;2026-10-02;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0400;2026-10-02;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0431;2026-10-02;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0322;2026-10-03;"En ligne";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0368;2026-10-03;"En ligne";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0336;2026-10-04;"Boutique";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0392;2026-10-04;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0409;2026-10-04;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0417;2026-10-04;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0426;2026-10-04;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0358;2026-10-05;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0429;2026-10-05;"Boutique";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0348;2026-10-06;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0370;2026-10-06;"Boutique";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0413;2026-10-06;"Boutique";"Sac coton";"Accessoires";2;52,20;24,80;27,40
+V0419;2026-10-06;"En ligne";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0326;2026-10-07;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0372;2026-10-07;"Boutique";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0384;2026-10-07;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0410;2026-10-07;"En ligne";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0343;2026-10-08;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0406;2026-10-08;"En ligne";"Sac coton";"Accessoires";2;58,00;24,80;33,20
+V0327;2026-10-09;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0356;2026-10-09;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0373;2026-10-09;"En ligne";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0404;2026-10-09;"Boutique";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0414;2026-10-09;"En ligne";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0355;2026-10-10;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0325;2026-10-11;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0328;2026-10-11;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0341;2026-10-11;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0354;2026-10-11;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0388;2026-10-11;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0408;2026-10-11;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0420;2026-10-11;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0333;2026-10-12;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0382;2026-10-12;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0405;2026-10-12;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0430;2026-10-12;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0375;2026-10-13;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0395;2026-10-13;"En ligne";"Vase grès";"Maison";1;35,10;20,70;14,40
+V0407;2026-10-13;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0349;2026-10-14;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0394;2026-10-14;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0401;2026-10-14;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0421;2026-10-14;"En ligne";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0324;2026-10-15;"Boutique";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0344;2026-10-15;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0369;2026-10-15;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0379;2026-10-15;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0396;2026-10-15;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0330;2026-10-16;"Boutique";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0337;2026-10-16;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0346;2026-10-16;"En ligne";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0351;2026-10-16;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0377;2026-10-16;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0389;2026-10-16;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0380;2026-10-17;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0415;2026-10-17;"Boutique";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0361;2026-10-18;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0390;2026-10-19;"Boutique";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0424;2026-10-19;"Boutique";"Savon artisanal";"Bien-être";1;8,10;3,50;4,60
+V0329;2026-10-20;"En ligne";"Vase grès";"Maison";3;117,00;62,10;54,90
+V0331;2026-10-20;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0335;2026-10-20;"Boutique";"Pochette";"Accessoires";2;39,60;17,60;22,00
+V0359;2026-10-20;"En ligne";"Pochette";"Accessoires";1;19,80;8,80;11,00
+V0360;2026-10-20;"Boutique";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0367;2026-10-20;"En ligne";"Bougie parfumée";"Maison";2;52,00;22,40;29,60
+V0371;2026-10-20;"En ligne";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0399;2026-10-20;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0416;2026-10-20;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0422;2026-10-20;"En ligne";"Pochette";"Accessoires";1;19,80;8,80;11,00
+V0321;2026-10-21;"Boutique";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0347;2026-10-21;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0403;2026-10-21;"En ligne";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0334;2026-10-22;"Boutique";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0391;2026-10-22;"Boutique";"Tasse céramique";"Maison";2;38,00;16,20;21,80
+V0418;2026-10-22;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0352;2026-10-23;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0374;2026-10-23;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0376;2026-10-23;"Boutique";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0423;2026-10-23;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0323;2026-10-24;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0350;2026-10-24;"Boutique";"Coffret bien-être";"Bien-être";1;40,50;25,90;14,60
+V0353;2026-10-24;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0387;2026-10-24;"Boutique";"Coffret bien-être";"Bien-être";2;81,00;51,80;29,20
+V0397;2026-10-24;"Boutique";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0425;2026-10-24;"Boutique";"Vase grès";"Maison";2;70,20;41,40;28,80
+V0362;2026-10-25;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0385;2026-10-25;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0386;2026-10-25;"En ligne";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0402;2026-10-25;"En ligne";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0381;2026-10-26;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0393;2026-10-26;"En ligne";"Coffret bien-être";"Bien-être";1;40,50;25,90;14,60
+V0411;2026-10-26;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0319;2026-10-27;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0332;2026-10-27;"Boutique";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0345;2026-10-27;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0357;2026-10-27;"Boutique";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0364;2026-10-27;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0378;2026-10-27;"En ligne";"Tasse céramique";"Maison";2;38,00;16,20;21,80
+V0412;2026-10-27;"En ligne";"Bijou fantaisie";"Accessoires";1;30,60;15,90;14,70
+V0428;2026-10-27;"Boutique";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0320;2026-10-28;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0340;2026-10-28;"Boutique";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0363;2026-10-28;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0366;2026-10-28;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0383;2026-10-28;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0437;2026-11-01;"En ligne";"Tasse céramique";"Maison";1;15,20;8,10;7,10
+V0441;2026-11-01;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0518;2026-11-01;"En ligne";"Bougie parfumée";"Maison";1;20,80;11,20;9,60
+V0529;2026-11-01;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0561;2026-11-01;"En ligne";"Crème mains";"Bien-être";2;28,80;20,40;8,40
+V0470;2026-11-02;"Boutique";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0471;2026-11-02;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0499;2026-11-02;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0525;2026-11-02;"En ligne";"Bijou fantaisie";"Accessoires";2;54,40;31,80;22,60
+V0534;2026-11-02;"En ligne";"Bougie parfumée";"Maison";1;20,80;11,20;9,60
+V0535;2026-11-02;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0465;2026-11-03;"Boutique";"Coffret bien-être";"Bien-être";3;135,00;77,70;57,30
+V0467;2026-11-03;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0562;2026-11-03;"Boutique";"Tasse céramique";"Maison";2;38,00;16,20;21,80
+V0435;2026-11-04;"En ligne";"Carnet relié";"Papeterie";2;25,60;13,00;12,60
+V0446;2026-11-04;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0474;2026-11-04;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0481;2026-11-04;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0488;2026-11-04;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0497;2026-11-04;"Boutique";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0507;2026-11-04;"En ligne";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0511;2026-11-04;"En ligne";"Pochette";"Accessoires";2;35,20;17,60;17,60
+V0517;2026-11-04;"En ligne";"Affiche illustrée";"Papeterie";1;19,20;9,40;9,80
+V0538;2026-11-04;"Boutique";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0453;2026-11-05;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0466;2026-11-05;"En ligne";"Crème mains";"Bien-être";1;14,40;10,20;4,20
+V0498;2026-11-05;"Boutique";"Coffret bien-être";"Bien-être";2;72,00;51,80;20,20
+V0563;2026-11-05;"Boutique";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0564;2026-11-05;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0472;2026-11-06;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0476;2026-11-06;"En ligne";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0491;2026-11-06;"Boutique";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0506;2026-11-06;"Boutique";"Tasse céramique";"Maison";1;15,20;8,10;7,10
+V0514;2026-11-06;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0477;2026-11-07;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0533;2026-11-07;"En ligne";"Vase grès";"Maison";1;31,20;20,70;10,50
+V0442;2026-11-08;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0452;2026-11-08;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0484;2026-11-08;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0486;2026-11-08;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0502;2026-11-08;"En ligne";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0520;2026-11-09;"Boutique";"Sac coton";"Accessoires";2;58,00;24,80;33,20
+V0434;2026-11-10;"Boutique";"Carnet relié";"Papeterie";2;32,00;13,00;19,00
+V0515;2026-11-10;"Boutique";"Pochette";"Accessoires";1;17,60;8,80;8,80
+V0454;2026-11-11;"En ligne";"Crème mains";"Bien-être";3;43,20;30,60;12,60
+V0468;2026-11-11;"En ligne";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0504;2026-11-11;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0522;2026-11-11;"Boutique";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0530;2026-11-11;"En ligne";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0546;2026-11-11;"Boutique";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0547;2026-11-11;"En ligne";"Vase grès";"Maison";1;31,20;20,70;10,50
+V0551;2026-11-11;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0440;2026-11-12;"En ligne";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0485;2026-11-12;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0503;2026-11-12;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0543;2026-11-12;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0557;2026-11-12;"En ligne";"Bougie parfumée";"Maison";2;52,00;22,40;29,60
+V0450;2026-11-13;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0451;2026-11-13;"En ligne";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0510;2026-11-13;"En ligne";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0545;2026-11-13;"Boutique";"Vase grès";"Maison";1;39,00;20,70;18,30
+V0548;2026-11-13;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0566;2026-11-13;"En ligne";"Bougie parfumée";"Maison";2;41,60;22,40;19,20
+V0568;2026-11-13;"Boutique";"Tasse céramique";"Maison";1;15,20;8,10;7,10
+V0456;2026-11-14;"En ligne";"Bougie parfumée";"Maison";2;52,00;22,40;29,60
+V0501;2026-11-14;"Boutique";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0542;2026-11-14;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0558;2026-11-14;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0565;2026-11-14;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0567;2026-11-14;"Boutique";"Crème mains";"Bien-être";1;14,40;10,20;4,20
+V0455;2026-11-15;"En ligne";"Pochette";"Accessoires";1;22,00;8,80;13,20
+V0463;2026-11-15;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0480;2026-11-15;"En ligne";"Savon artisanal";"Bien-être";2;18,00;7,00;11,00
+V0494;2026-11-15;"En ligne";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0537;2026-11-15;"En ligne";"Crème mains";"Bien-être";2;36,00;20,40;15,60
+V0554;2026-11-15;"En ligne";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0464;2026-11-16;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0509;2026-11-16;"Boutique";"Carte illustrée";"Papeterie";1;4,00;2,05;1,95
+V0513;2026-11-16;"Boutique";"Bijou fantaisie";"Accessoires";1;27,20;15,90;11,30
+V0519;2026-11-16;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0526;2026-11-16;"En ligne";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0549;2026-11-16;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0438;2026-11-17;"En ligne";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0444;2026-11-17;"Boutique";"Pochette";"Accessoires";3;66,00;26,40;39,60
+V0461;2026-11-17;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0508;2026-11-17;"Boutique";"Bougie parfumée";"Maison";2;52,00;22,40;29,60
+V0524;2026-11-17;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0544;2026-11-17;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0550;2026-11-17;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0432;2026-11-18;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0482;2026-11-18;"En ligne";"Tasse céramique";"Maison";2;38,00;16,20;21,80
+V0492;2026-11-18;"Boutique";"Bijou fantaisie";"Accessoires";3;102,00;47,70;54,30
+V0527;2026-11-18;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0539;2026-11-19;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0490;2026-11-20;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0439;2026-11-21;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0445;2026-11-21;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0460;2026-11-21;"En ligne";"Pochette";"Accessoires";2;44,00;17,60;26,40
+V0479;2026-11-21;"Boutique";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0487;2026-11-21;"En ligne";"Sac coton";"Accessoires";3;87,00;37,20;49,80
+V0505;2026-11-21;"Boutique";"Bijou fantaisie";"Accessoires";2;68,00;31,80;36,20
+V0516;2026-11-21;"En ligne";"Savon artisanal";"Bien-être";2;14,40;7,00;7,40
+V0536;2026-11-21;"Boutique";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0569;2026-11-21;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0570;2026-11-21;"En ligne";"Coffret bien-être";"Bien-être";1;36,00;25,90;10,10
+V0459;2026-11-22;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0469;2026-11-22;"En ligne";"Bougie parfumée";"Maison";1;26,00;11,20;14,80
+V0521;2026-11-22;"En ligne";"Bougie parfumée";"Maison";2;52,00;22,40;29,60
+V0531;2026-11-22;"Boutique";"Crème mains";"Bien-être";1;18,00;10,20;7,80
+V0555;2026-11-22;"Boutique";"Bougie parfumée";"Maison";2;52,00;22,40;29,60
+V0448;2026-11-23;"En ligne";"Affiche illustrée";"Papeterie";2;48,00;18,80;29,20
+V0458;2026-11-23;"Boutique";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0475;2026-11-23;"En ligne";"Carnet relié";"Papeterie";2;25,60;13,00;12,60
+V0478;2026-11-23;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0500;2026-11-23;"En ligne";"Coffret bien-être";"Bien-être";2;90,00;51,80;38,20
+V0528;2026-11-23;"Boutique";"Crème mains";"Bien-être";1;14,40;10,20;4,20
+V0532;2026-11-23;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0433;2026-11-24;"Boutique";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0496;2026-11-24;"Boutique";"Savon artisanal";"Bien-être";3;21,60;10,50;11,10
+V0553;2026-11-24;"Boutique";"Vase grès";"Maison";2;78,00;41,40;36,60
+V0489;2026-11-25;"En ligne";"Coffret bien-être";"Bien-être";1;36,00;25,90;10,10
+V0493;2026-11-25;"En ligne";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0523;2026-11-25;"Boutique";"Tasse céramique";"Maison";1;15,20;8,10;7,10
+V0443;2026-11-26;"En ligne";"Vase grès";"Maison";1;31,20;20,70;10,50
+V0447;2026-11-26;"Boutique";"Carte illustrée";"Papeterie";2;10,00;4,10;5,90
+V0457;2026-11-26;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0462;2026-11-26;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0541;2026-11-26;"Boutique";"Coffret bien-être";"Bien-être";1;45,00;25,90;19,10
+V0552;2026-11-26;"Boutique";"Carnet relié";"Papeterie";1;16,00;6,50;9,50
+V0559;2026-11-26;"En ligne";"Carte illustrée";"Papeterie";1;5,00;2,05;2,95
+V0449;2026-11-27;"En ligne";"Savon artisanal";"Bien-être";1;9,00;3,50;5,50
+V0473;2026-11-27;"Boutique";"Sac coton";"Accessoires";1;23,20;12,40;10,80
+V0483;2026-11-27;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
+V0540;2026-11-27;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0556;2026-11-27;"En ligne";"Sac coton";"Accessoires";1;29,00;12,40;16,60
+V0436;2026-11-28;"En ligne";"Bijou fantaisie";"Accessoires";1;34,00;15,90;18,10
+V0495;2026-11-28;"En ligne";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0512;2026-11-28;"Boutique";"Affiche illustrée";"Papeterie";1;24,00;9,40;14,60
+V0560;2026-11-28;"En ligne";"Tasse céramique";"Maison";1;19,00;8,10;10,90
